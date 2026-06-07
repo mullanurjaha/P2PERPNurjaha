@@ -21,7 +21,7 @@ namespace P2PERP.Controllers
         BALAccount bal = new BALAccount();
 
         /// <summary>
-        /// Displays the login page and clears any existing session.
+        /// Displays the hrllon  login page and clears any existing session.
         /// </summary>
         /// <returns>The login view.</returns>
         [HttpGet]
